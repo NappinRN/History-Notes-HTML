@@ -1,0 +1,385 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--c1:#1a1a2e;--c2:#16213e;--acc:#e8b86d;--acc2:#7ec8c8;--acc3:#c77dbd;--acc4:#7bc67e;--acc5:#e07070;--acc6:#7090e0;--acc7:#e09060;--text:#f0ede8;--muted:#a09a90;--card:#1e2440;--border:rgba(255,255,255,0.08)}
+body{background:var(--c1);color:var(--text);font-family:'Georgia',serif;padding:0}
+h1{font-size:17px;font-weight:400;letter-spacing:.05em;color:var(--muted);text-transform:uppercase;padding:1.2rem 1.2rem .5rem;border-bottom:0.5px solid var(--border);margin-bottom:1rem}
+.topics{display:flex;flex-direction:column;gap:0}
+.topic{border-bottom:0.5px solid var(--border)}
+.topic-header{display:flex;align-items:center;gap:12px;padding:.85rem 1.2rem;cursor:pointer;user-select:none;transition:background .15s}
+.topic-header:hover{background:rgba(255,255,255,0.03)}
+.topic-num{font-size:11px;font-weight:700;letter-spacing:.1em;min-width:22px;color:var(--muted)}
+.topic-title{font-size:14px;font-weight:400;letter-spacing:.02em;flex:1}
+.topic-era{font-size:11px;color:var(--muted);margin-right:8px}
+.chevron{font-size:10px;color:var(--muted);transition:transform .25s}
+.topic.open .chevron{transform:rotate(180deg)}
+.topic-body{display:none;padding:0 1.2rem 1.2rem 3.4rem}
+.topic.open .topic-body{display:block}
+.section{margin-bottom:1rem}
+.section-label{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:6px;padding:2px 8px;border-radius:3px;display:inline-block}
+ul{list-style:none;padding:0}
+ul li{font-size:13px;color:#ccc8c0;line-height:1.65;padding:3px 0 3px 14px;position:relative;font-family:'Georgia',serif}
+ul li::before{content:"–";position:absolute;left:0;color:var(--muted)}
+ul li strong{color:var(--text);font-weight:600}
+ul li em{color:var(--muted);font-style:italic}
+.sub{padding-left:14px!important}
+.sub::before{content:"·"!important;color:var(--muted)}
+.accent{border-left:2px solid;padding-left:10px;margin:10px 0;font-size:12px;color:var(--muted);font-style:italic;line-height:1.6}
+</style>
+
+<div>
+<h1>Year 10 History — Topic Notes</h1>
+<div class="topics">
+
+<!-- T1 -->
+<div class="topic" id="t1">
+<div class="topic-header" onclick="toggle('t1')">
+  <span class="topic-num">01</span>
+  <span class="topic-title" style="color:var(--acc)">Early Protest Movement</span>
+  <span class="topic-era">1920s–1930s</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(232,184,109,0.15);color:var(--acc)">Context</span>
+    <ul>
+      <li>After colonisation, Aboriginal people were placed under <strong>Protection Acts</strong>. Government boards controlled where they lived, worked, and who they married.</li>
+      <li>Children were removed from families and placed in institutions, an early form of what became the <strong>Stolen Generations</strong>.</li>
+      <li>Life in institutions was harsh: <em>Kinchela Boys Home</em> (NSW) and <em>Cootamundra Domestic Training Home for Aboriginal Girls</em>. Children were trained as servants and cut off from their culture and language.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(232,184,109,0.15);color:var(--acc)">Fred Maynard & the AAPA</span>
+    <ul>
+      <li>Founded the <strong>Australian Aboriginal Progressive Association (AAPA)</strong> in <strong>1924</strong>, the first major First Nations political organisation.</li>
+      <li>Four key aims:
+        <ul>
+          <li class="sub">Return of land to Aboriginal people</li>
+          <li class="sub">Stop the removal of Aboriginal children from families</li>
+          <li class="sub">Aboriginal control of Aboriginal affairs</li>
+          <li class="sub">End to government board control of Aboriginal lives</li>
+        </ul>
+      </li>
+      <li>AAPA disbanded by <strong>late 1927</strong> due to government harassment, surveillance, and the imprisonment of key members.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(232,184,109,0.15);color:var(--acc)">William Cooper, Ferguson & the Day of Mourning</span>
+    <ul>
+      <li><strong>William Cooper</strong> and <strong>William Ferguson</strong> founded the <strong>Aborigines' League</strong> in <strong>1937</strong>.</li>
+      <li>Cooper petitioned King George VI requesting Aboriginal representation in Parliament. The petition was blocked by the Australian government.</li>
+      <li><strong>Jack Patten</strong> and Cooper organised the <strong>Day of Mourning</strong> on 26 January 1938 in Sydney, on the 150th anniversary of British colonisation.</li>
+      <li>Passed resolutions demanding full citizenship rights, an end to the Aborigines Protection Board, and return of land.</li>
+      <li>Jack Patten edited the <strong><em>Abo Call</em></strong>, the first newspaper produced by and for Aboriginal people.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(232,184,109,0.15);color:var(--acc)">Government Policies</span>
+    <ul>
+      <li><strong>Protection</strong>: reserves, board control, restriction of movement. The aim was to manage and control Aboriginal people.</li>
+      <li><strong>Assimilation</strong> (from 1930s): policy of absorbing Aboriginal people into white society. Children were removed to break cultural ties, creating the <strong>Stolen Generations</strong>.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T2 -->
+<div class="topic" id="t2">
+<div class="topic-header" onclick="toggle('t2')">
+  <span class="topic-num">02</span>
+  <span class="topic-title" style="color:var(--acc2)">International Civil Rights (US)</span>
+  <span class="topic-era">1940s–1960s</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(126,200,200,0.15);color:var(--acc2)">UDHR 1948</span>
+    <ul>
+      <li>The UN General Assembly adopted the <strong>Universal Declaration of Human Rights (UDHR)</strong> on <strong>10 December 1948</strong>.</li>
+      <li>Australian <strong>Dr H.V. Evatt</strong> played a key role as President of the UN General Assembly.</li>
+      <li><strong>Eleanor Roosevelt</strong> chaired the drafting committee and described the UDHR as a "Magna Carta for all humanity".</li>
+      <li>Established that rights are <strong>inalienable</strong>, meaning they cannot be taken away by any government.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(126,200,200,0.15);color:var(--acc2)">Segregation & Rosa Parks</span>
+    <ul>
+      <li>US laws enforced <strong>racial segregation</strong>, with separate schools, buses, and facilities for Black Americans.</li>
+      <li>The <strong>Montgomery City Code</strong> required Black passengers to give up seats to white passengers on buses.</li>
+      <li><strong>Rosa Parks</strong> refused to give up her seat in <strong>1955</strong>, which sparked the <strong>Montgomery Bus Boycott</strong> lasting 381 days.</li>
+      <li>On <strong>17 May 1954</strong>, the US Supreme Court ruled segregation of public schools <strong>unconstitutional</strong> in <em>Brown v Board of Education</em>.</li>
+      <li>Led to integration attempts, for example <strong>Little Rock 1957</strong> where 1,200 soldiers were deployed to protect 9 Black students enrolling at Central High School.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(126,200,200,0.15);color:var(--acc2)">Martin Luther King & Freedom Rides</span>
+    <ul>
+      <li><strong>Martin Luther King Jr</strong> led non-violent campaigns for civil rights including marches, sit-ins, and boycotts.</li>
+      <li><strong>US Freedom Rides (1961)</strong>: activists rode interstate buses to challenge segregation in bus terminals across the South.</li>
+      <li>Riders faced violent attacks from white mobs. <strong>Robert F. Kennedy (RFK)</strong> as Attorney General intervened to protect riders.</li>
+      <li><strong>Civil Rights Act 1964</strong>: outlawed discrimination based on race, colour, religion, sex, and national origin.</li>
+      <li><strong>Voting Rights Act 1965</strong>: banned discriminatory voting practices, a direct result of the <strong>March on Selma</strong> (Bloody Sunday).</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(126,200,200,0.15);color:var(--acc2)">Malcolm X & Black Nationalism</span>
+    <ul>
+      <li><strong>Nation of Islam (NOI)</strong>: a Black nationalist organisation led by <strong>Elijah Muhammad</strong> that rejected integration and called for Black separatism.</li>
+      <li><strong>Malcolm X</strong> became NOI's most prominent spokesperson and advocated self-defence rather than non-violence.</li>
+      <li>Malcolm X later left NOI, moderated his views, and was assassinated in 1965.</li>
+      <li>NOI's message spread through a TV documentary that shocked mainstream America.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T3 -->
+<div class="topic" id="t3">
+<div class="topic-header" onclick="toggle('t3')">
+  <span class="topic-num">03</span>
+  <span class="topic-title" style="color:var(--acc3)">1965 Freedom Ride</span>
+  <span class="topic-era">Australia</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(199,125,189,0.15);color:var(--acc3)">Background</span>
+    <ul>
+      <li>Even after Aboriginal people gained the right to vote federally in <strong>1962</strong>, discrimination continued in daily life.</li>
+      <li>Aboriginal people were still banned from town swimming pools, cinemas, and other public spaces in many NSW towns.</li>
+      <li>Inspired directly by the US Freedom Rides of the early 1960s.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(199,125,189,0.15);color:var(--acc3)">The Ride</span>
+    <ul>
+      <li>Organised by <strong>Charles (Charlie) Perkins</strong>, the first Aboriginal person to graduate from the University of Sydney, along with <strong>Student Action for Aborigines (SAFA)</strong>.</li>
+      <li>February 1965: a bus of students toured outback NSW towns including <strong>Walgett, Moree, and Bowraville</strong>.</li>
+      <li>Students filmed and documented conditions including substandard housing, segregated facilities, and widespread poverty.</li>
+      <li>In Moree, students escorted Aboriginal children into the local swimming pool from which they were banned.</li>
+      <li>Riders faced a <strong>hostile reception</strong>: eggs thrown at the bus and local residents attempting to block entry to facilities.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(199,125,189,0.15);color:var(--acc3)">Impact & Legacy</span>
+    <ul>
+      <li>Brought racial discrimination to <strong>national media attention</strong> for the first time. TV coverage shocked many Australians.</li>
+      <li>Built momentum toward the <strong>1967 referendum</strong>.</li>
+      <li>Perkins said: <em>"We achieved more in three weeks than had been achieved in the previous decade."</em></li>
+      <li>Legacy: inspired future Aboriginal activists and helped shift public opinion.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(199,125,189,0.15);color:var(--acc3)">Voting Rights Timeline (key dates)</span>
+    <ul>
+      <li><strong>1902</strong>: Commonwealth Franchise Act explicitly excluded Aboriginal people from the federal vote.</li>
+      <li><strong>1962</strong>: Federal law changed, giving Aboriginal people the right to vote in federal elections.</li>
+      <li><strong>1965</strong>: Queensland became the last state to give Aboriginal people the state vote.</li>
+      <li><strong>1984</strong>: Voting made compulsory for Aboriginal Australians, the same as all Australians.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T4 -->
+<div class="topic" id="t4">
+<div class="topic-header" onclick="toggle('t4')">
+  <span class="topic-num">04</span>
+  <span class="topic-title" style="color:var(--acc4)">1967 Referendum</span>
+  <span class="topic-era">Australia</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(123,198,126,0.15);color:var(--acc4)">Background</span>
+    <ul>
+      <li>The Australian Constitution (1901) contained two discriminatory clauses:
+        <ul>
+          <li class="sub"><strong>Section 127</strong>: Aboriginal people were not counted in the national census.</li>
+          <li class="sub"><strong>Section 51(xxvi)</strong>: The federal government could not make laws specifically for Aboriginal people.</li>
+        </ul>
+      </li>
+      <li>Activist Chika Dixon stated the constitution treated Aboriginal people as less than human.</li>
+      <li>Campaign for change was led by <strong>FCAATSI</strong> (Federal Council for the Advancement of Aboriginal and Torres Strait Islanders).</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(123,198,126,0.15);color:var(--acc4)">The Vote</span>
+    <ul>
+      <li>Held on <strong>27 May 1967</strong>.</li>
+      <li>Two proposals: remove Section 127 and amend Section 51 to allow federal laws for Aboriginal people.</li>
+      <li>Result: <strong>90.77% voted YES</strong>, the highest Yes vote in any Australian referendum.</li>
+      <li><strong>Bipartisan</strong> support: both Labor and Liberal parties backed the Yes campaign.</li>
+      <li>Passed in all six states.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(123,198,126,0.15);color:var(--acc4)">Significance & Limits</span>
+    <ul>
+      <li>Did not automatically grant citizenship, land rights, or equal pay.</li>
+      <li>Did give the <strong>federal government power</strong> to act on Aboriginal affairs, previously left to states which had the worst policies.</li>
+      <li>Pat O'Shane stated the referendum was a beginning, not an end, and that real change still needed to follow.</li>
+      <li><strong>Integration</strong> (not assimilation) became the new policy goal, where Aboriginal people could maintain their culture while participating in Australian society.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T5 -->
+<div class="topic" id="t5">
+<div class="topic-header" onclick="toggle('t5')">
+  <span class="topic-num">05</span>
+  <span class="topic-title" style="color:var(--acc5)">Land Rights & Mabo</span>
+  <span class="topic-era">1960s–1990s</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,112,112,0.15);color:var(--acc5)">Wave Hill Walk-Off 1966</span>
+    <ul>
+      <li>Gurindji stockmen at <strong>Wave Hill Station (NT)</strong>, owned by the Vestey Brothers, walked off in protest.</li>
+      <li>Led by <strong>Vincent Lingiari</strong>. Initially about wages, the protest became a <strong>land rights movement</strong>.</li>
+      <li>The walk-off lasted <strong>9 years</strong>.</li>
+      <li><strong>PM Gough Whitlam</strong> (1975) symbolically poured soil into Lingiari's hands, representing the return of Gurindji land. A powerful moment in the land rights movement.</li>
+      <li>Paul Kelly's song <em>"From Little Things Big Things Grow"</em> tells this story.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,112,112,0.15);color:var(--acc5)">Tent Embassy & Yirrkala Petition</span>
+    <ul>
+      <li><strong>Yirrkala Bark Petition (1963)</strong>: the first formal document presented to Australian Parliament by Aboriginal people. The Yolŋu people of Arnhem Land protested the excision of their land.</li>
+      <li><strong>Tent Embassy (1972)</strong>: erected on the lawns of Parliament House to demand land rights and sovereignty. It became a powerful and ongoing symbol.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,112,112,0.15);color:var(--acc5)">Mabo Case 1992</span>
+    <ul>
+      <li><strong>Eddie Mabo</strong>, a Torres Strait Islander from Murray Island, fought for legal recognition of his people's land rights.</li>
+      <li>The case began in 1982. Mabo died 5 months before the decision was handed down.</li>
+      <li>On <strong>3 June 1992</strong>, the High Court ruled in favour and overturned <strong>terra nullius</strong>.</li>
+      <li>The court recognised that First Nations people had rights to land they traditionally owned and continued to occupy, called <strong>Native Title</strong>.</li>
+      <li><strong>Native Title Act 1993</strong>: established the <strong>National Native Title Tribunal</strong> to manage claims.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,112,112,0.15);color:var(--acc5)">Wik Decision & Howard Government</span>
+    <ul>
+      <li><strong>Wik Decision (1996)</strong>: the High Court ruled native title could <strong>coexist with pastoral leases</strong>.</li>
+      <li><strong>Pauline Hanson</strong> argued the decision threatened farmers and fuelled a conservative backlash.</li>
+      <li>PM <strong>John Howard</strong> introduced the <em>Native Title Amendment Act 1998</em> (the "10 Point Plan"), which significantly <strong>reduced native title rights</strong> and extinguished many claims on pastoral leases.</li>
+      <li>The Native Title Tribunal processed thousands of claims and land was returned in some cases.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T6 -->
+<div class="topic" id="t6">
+<div class="topic-header" onclick="toggle('t6')">
+  <span class="topic-num">06</span>
+  <span class="topic-title" style="color:var(--acc6)">Torres Strait Islanders</span>
+  <span class="topic-era">Identity & Rights</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(112,144,224,0.15);color:var(--acc6)">Identity</span>
+    <ul>
+      <li>The Torres Strait Islands are located between <strong>Cape York (QLD) and Papua New Guinea</strong>.</li>
+      <li>Torres Strait Islander people have a distinct culture, language, and identity from mainland Aboriginal peoples. This difference is important to recognise.</li>
+      <li><strong>Torres Strait Islander Flag</strong>: green (land), blue (sea), black (people), with a white <em>dhari</em> (headdress) in the centre and a white five-pointed star below.</li>
+      <li>The flag was officially recognised as a flag of Australia, a major milestone for Torres Strait Islander identity.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(112,144,224,0.15);color:var(--acc6)">History of Oppression</span>
+    <ul>
+      <li>The Queensland government controlled Torres Strait Islanders under <strong>protection legislation</strong>, regulating movement, work, and wages well into the 1970s.</li>
+      <li><strong>WWII discrimination</strong>: Torres Strait Islander soldiers served in the <strong>Torres Strait Light Infantry Battalion</strong> but were paid significantly less than white soldiers, known as "Black wages".</li>
+      <li>They faced racial discrimination in the military despite fighting for Australia.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(112,144,224,0.15);color:var(--acc6)">Rights & Governance</span>
+    <ul>
+      <li>Gained the right to vote in <strong>Queensland state elections in 1965</strong> and in federal elections in 1962.</li>
+      <li><strong>Torres Strait Regional Authority (TSRA)</strong>: established to provide self-governance for the islands, managing services, community development, culture, and land.</li>
+      <li>Torres Strait peoples have a <strong>separate status</strong> within the broader First Nations framework, with distinct rights and cultural recognition.</li>
+      <li>Eddie Mabo was himself a Torres Strait Islander, making the Mabo case central to Torres Strait Islander land rights.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+<!-- T7 -->
+<div class="topic" id="t7">
+<div class="topic-header" onclick="toggle('t7')">
+  <span class="topic-num">07</span>
+  <span class="topic-title" style="color:var(--acc7)">Reconciliation & the Apology</span>
+  <span class="topic-era">1990s–2020s</span>
+  <span class="chevron">▼</span>
+</div>
+<div class="topic-body">
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,144,96,0.15);color:var(--acc7)">Redfern Speech 1992</span>
+    <ul>
+      <li>PM <strong>Paul Keating</strong> delivered the <strong>Redfern Speech</strong> on 10 December 1992, a landmark moment in reconciliation.</li>
+      <li>The first time an Australian PM acknowledged non-Indigenous Australia's responsibility for the dispossession and suffering of Aboriginal people.</li>
+      <li>Significance: it changed the public conversation and acknowledged the truth of history.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,144,96,0.15);color:var(--acc7)">Bringing Them Home Report 1997</span>
+    <ul>
+      <li>National inquiry into the <strong>Stolen Generations</strong>, the children forcibly removed from families under protection and assimilation policies.</li>
+      <li>Report tabled 1997. Found the removals constituted <strong>genocide</strong> under international law.</li>
+      <li>Recommended a formal government apology. <strong>PM John Howard refused</strong>.</li>
+      <li>Howard's view: current generations should not apologise for past generations' actions, and he was concerned about legal liability.</li>
+      <li><strong>Governor-General Sir William Deane</strong> publicly expressed sorrow and called for healing, filling the gap left by Howard's refusal.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,144,96,0.15);color:var(--acc7)">The Sorry Debate</span>
+    <ul>
+      <li>Deep public division on the question of an apology:
+        <ul>
+          <li class="sub"><strong>For apology</strong>: moral responsibility for past wrongs; acknowledgment heals; saying sorry does not mean legal liability.</li>
+          <li class="sub"><strong>Against apology</strong>: current Australians are not personally responsible; concern about compensation claims; the "black armband" view of history.</li>
+        </ul>
+      </li>
+      <li>Howard (1996, Parliament): emphasised "practical reconciliation", focusing on services and outcomes rather than symbolic gestures.</li>
+      <li><strong>2007 NT Intervention</strong>: the Howard government intervened in NT Aboriginal communities over child abuse concerns. Controversial, with many Elders opposing the methods used.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,144,96,0.15);color:var(--acc7)">The Apology 2008</span>
+    <ul>
+      <li>PM <strong>Kevin Rudd</strong> delivered the <strong>National Apology to the Stolen Generations</strong> on <strong>13 February 2008</strong>, the first act of the new Labor government.</li>
+      <li>A formal apology was delivered in Parliament and watched by Aboriginal people inside and outside Parliament House.</li>
+      <li>Opposition leader <strong>Brendan Nelson</strong> also apologised, giving bipartisan support.</li>
+      <li>Pat Dodson called it a historic moment but emphasised that action must follow words.</li>
+      <li>Tom Calma welcomed the apology as the beginning of a new relationship.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <span class="section-label" style="background:rgba(224,144,96,0.15);color:var(--acc7)">Closing the Gap & Recent Developments</span>
+    <ul>
+      <li><strong>Closing the Gap</strong>: a government initiative to reduce disparities between Indigenous and non-Indigenous Australians in health, education, life expectancy, and employment.</li>
+      <li>Progress has been slow and uneven, with some targets met and others not.</li>
+      <li><strong>Uluru Statement from the Heart (2017)</strong>: called for a <em>Voice to Parliament</em>, a <em>Makarrata Commission</em> (truth-telling and treaty), and constitutional recognition.</li>
+      <li><strong>2023 Voice Referendum</strong>: the proposal for a constitutionally enshrined First Nations Voice to Parliament was defeated with approximately 60% voting No.</li>
+      <li><strong>Yoorook Justice Commission (Vic)</strong>: Victoria's truth-telling inquiry into injustices against First Peoples, currently ongoing.</li>
+    </ul>
+  </div>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+function toggle(id){
+  const el = document.getElementById(id);
+  el.classList.toggle('open');
+}
+</script>
